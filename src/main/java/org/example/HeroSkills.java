@@ -19,7 +19,7 @@ record Skill(
                 "**%s** (%s)\n" +
                         "*Cooldown/Cost:* %s\n" +
                         "*Description:* %s\n",
-                this.skill_name,
+                this.skill_name.toUpperCase(),
                 this.skill_type,
                 this.skill_cd_cost.isEmpty() ? "N/A" : this.skill_cd_cost,
                 this.skill_desc.replaceAll("<[^>]*>", "")
@@ -48,7 +48,7 @@ public record HeroSkills(
         sb.append(String.format("--- Skill Details for %s ---\n", this.hero_name));
         sb.append(String.format("* **Type:** %s\n", String.join(" / ", this.hero_type)));
         sb.append(String.format("* **Specialty:** %s\n", String.join(" / ", this.hero_speciality)));
-        sb.append("--- \n");
+        sb.append("--- \n\n");
 
         for (Skill skill : skill_list) {
             sb.append(skill.getString());
