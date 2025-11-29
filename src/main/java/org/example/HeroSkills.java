@@ -19,6 +19,7 @@ record Skill(
                         **%s** (%s)
                         *Cooldown/Cost:* %s
                         *Description:* %s
+                        \n-----------------------------------------------------------------
                         """,
                 this.skill_name.toUpperCase(),
                 this.skill_type,
