@@ -15,9 +15,11 @@ record Skill(
 
     public String getString() {
         return String.format(
-                "**%s** (%s)\n" +
-                        "*Cooldown/Cost:* %s\n" +
-                        "*Description:* %s\n",
+                """
+                        **%s** (%s)
+                        *Cooldown/Cost:* %s
+                        *Description:* %s
+                        """,
                 this.skill_name.toUpperCase(),
                 this.skill_type,
                 this.skill_cd_cost.isEmpty() ? "N/A" : this.skill_cd_cost,
